@@ -1,3 +1,5 @@
+The following instructions allow PCRE2 with JIT support to be built for Linux on IBM Z. JIT support is currently work-in-progress and performance may be lower than expected.
+
 ## 1) Install Dependencies
 
 * Ubuntu 18.04
